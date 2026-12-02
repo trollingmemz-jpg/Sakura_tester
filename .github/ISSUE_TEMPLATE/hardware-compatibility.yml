@@ -1,0 +1,31 @@
+name: Hardware compatibility
+description: Report RGB hardware compatibility results
+title: "[Hardware]: "
+labels:
+  - hardware
+body:
+  - type: input
+    id: manufacturer
+    attributes:
+      label: Manufacturer
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Exact model / part number
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware/software version
+      required: false
+  - type: input
+    id: sakura
+    attributes:
+      label: Sakura version/build
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Compatibility result
+      required: true
