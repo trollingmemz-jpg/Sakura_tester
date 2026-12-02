@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a reproducible Sakura bug
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Sakura version/build
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware
+      description: Include exact relevant models. Do not include personal identifiers.
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Remove secrets, credentials, and unnecessary personal data before uploading.
+      required: false
