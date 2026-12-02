@@ -1,0 +1,17 @@
+name: Security report
+description: Do not use this public issue form for vulnerabilities
+title: "[SECURITY]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Stop. Do not disclose vulnerability details in a public GitHub issue.**
+
+        Use the private security reporting process in SECURITY_REPORTING.md and contact the Sakura developer through the approved private channel.
+  - type: checkboxes
+    id: acknowledged
+    attributes:
+      label: Confirmation
+      options:
+        - label: I understand that public vulnerability details should not be posted here.
+          required: true
